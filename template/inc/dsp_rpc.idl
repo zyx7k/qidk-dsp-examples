@@ -1,0 +1,6 @@
+#include "AEEStdDef.idl"
+#include "remote.idl"
+
+interface dsp_rpc : remote_handle64 {
+   long hello_world();
+};

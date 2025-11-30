@@ -1,0 +1,11 @@
+android_*
+hexagon_*
+.cache
+test_data
+disassembled.txt
+log.txt
+compile_commands.json
+convert_to_csv.py
+itrace_results
+trace_results
+profile_bins

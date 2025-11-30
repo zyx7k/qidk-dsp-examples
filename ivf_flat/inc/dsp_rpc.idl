@@ -1,0 +1,7 @@
+#include "AEEStdDef.idl"
+#include "remote.idl"
+
+interface dsp_rpc : remote_handle64 {
+   long indexing_threaded_hvx(inrout sequence<float> db, in unsigned long embedding_size, rout long long duration);
+   long searching_dot_product(inrout sequence<float> db, inrout sequence<float> query, in unsigned long batch_size, in unsigned long embedding_size, inrout sequence<float> result, rout long long duration);
+};
